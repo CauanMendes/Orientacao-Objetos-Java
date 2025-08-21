@@ -1,0 +1,15 @@
+<projetos_da_empresa>
+        
+    <projeto local="Santo Andre" nome="produtox">
+                
+        <Trabalhador cpf="555.555.555-55" nome="Silva">Gerenete de Projeto</Trabalhador>
+            
+    </projeto>
+    
+    <pai_2 atribute2="value" atributo1="value">
+        <filho atributo1="value" atributo2="value">conteudo</filho>
+        <filho atributo1="value" atributo2="value">
+            <filho atributo1="value" atributo2="value">conteudo</filho>
+        </filho>
+    </pai_2>
+</projetos_da_empresa>
